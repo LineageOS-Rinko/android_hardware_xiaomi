@@ -1,6 +1,6 @@
 <manifest version="1.0" type="device">
     <hal format="aidl">
-        <name>vendor.lineage.touch</name>
+        <name>vendor.rinko.touch</name>
         <version>1</version>
         <interface>
             <name>IKeyDisabler</name>
